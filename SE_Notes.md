@@ -26,4 +26,6 @@ Top Tips to keep SE performant:
 
 13.  **Subgrid responsibly**  Subgrids bring a lot of unique opportunities to SE.  If you do chose to use them for decorative or functional bits of a ship, ensure they are magplated/landing gear locked to the parent.  This measure will alleviate _some_ of the physics cost.  It's also recommended to merge block them in place when feasible, like wings folding/deploying could be merge blocked into their stowed or deployed position, and need only exist as subgrids for the brief transition period.
 
+14.  **Control thyself!** For clients/SP only- Modded hotbar actions are checked every tick, for every block.  If you have 5 hotbars all full of mod-added options for a hundred blocks, that's thousands of checks per second.  It's the cost of doing business with Keen and most folks aren't likely to bump into this, but it is something to keep in mind when adding every possible option to your hotbar.
+
 Note that these are data-driven observations coming from scrounging SE source code, profiling in-game, and years of development with servers focused on optimizations.
