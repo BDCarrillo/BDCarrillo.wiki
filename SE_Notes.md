@@ -28,4 +28,6 @@ Top Tips to keep SE performant:
 
 14.  **Control thyself!** For clients/SP only- Modded hotbar actions are checked every tick, for every block.  If you have 5 hotbars all full of mod-added options for a hundred blocks, that's thousands of checks per second.  It's the cost of doing business with Keen and most folks aren't likely to bump into this, but it is something to keep in mind when adding every possible option to your hotbar.
 
+15.  **Project with care** Projections themselves, updating dynamically in combat, are particularly egregious as each grid update (of the grid projecting/being shot) causes a recalculation of what the projector shows.  Each of those recalculations also need to check physics (expensive) for floating objects/other grids in the projected block spaces.
+
 Note that these are data-driven observations coming from scrounging SE source code, profiling in-game, and years of development with servers focused on optimizations.
